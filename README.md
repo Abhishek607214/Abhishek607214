@@ -1,4 +1,4 @@
-## Hi, I am Abhishek👋
+# Hi, I'm Abhishek Singh 👋
 # 💫 About Me:
 💻 Computer Science Engineering student with a strong interest in software development.<br><br>🚀 Passionate about building scalable and user-friendly web applications using the MERN Stack.<br><br>📚 Continuously improving my skills in Data Structures, Backend Development, and System Design.<br><br>🛠️ Focused on writing clean, maintainable code and learning through real-world projects.<br><br>🤝 Currently seeking internship opportunities to contribute, learn, and grow as a software developer.
 
